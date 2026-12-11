@@ -59,7 +59,7 @@ export default function GuestDetailPage() {
         ["Attendance Status", <StatusBadge key="s" value={guest.attendanceStatus} />],
         [
           "Interested in Cap / Gele",
-          { GELE: "Gele (₦10,000)", CAP: "Cap (₦7,000)", NONE: "Not interested" }[guest.capGeleInterest] ?? "—",
+          { GELE: "Gele (₦15,000)", CAP: "Cap (₦10,000)", NONE: "Not interested" }[guest.capGeleInterest] ?? "—",
         ],
         ["Sender Name on Transfer", guest.paymentSenderName ?? "—"],
         ["Proof of Payment", renderPaymentProof(guest)],

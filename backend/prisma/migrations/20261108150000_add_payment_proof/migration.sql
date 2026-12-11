@@ -2,7 +2,15 @@ BEGIN TRY
 
 BEGIN TRAN;
 
-ALTER TABLE [dbo].[Guest] ADD [paymentProof] NVARCHAR(MAX), [paymentProofName] NVARCHAR(255), [paymentSenderName] NVARCHAR(120);
+IF COL_LENGTH('[dbo].[Guest]', 'paymentProof') IS NULL
+BEGIN
+    ALTER TABLE [dbo].[Guest] ADD [paymentProof] NVARCHAR(MAX);
+END;
+
+IF COL_LENGTH('[dbo].[Guest]', 'paymentProofName') IS NULL
+BEGIN
+    ALTER TABLE [dbo].[Guest] ADD [paymentProofName] NVARCHAR(255);
+END;
 
 COMMIT TRAN;
 
@@ -16,4 +24,3 @@ END;
 THROW
 
 END CATCH
-

@@ -301,8 +301,8 @@ export default function RsvpPage() {
                     {(
                       [
                         ["NONE", "Not interested", ""],
-                        ["GELE", "Gele", "₦10,000"],
-                        ["CAP", "Cap", "₦7,000"],
+                        ["GELE", "Gele", "₦15,000"],
+                        ["CAP", "Cap", "₦10,000"],
                       ] as const
                     ).map(([value, text, price]) => (
                       <label
@@ -323,7 +323,7 @@ export default function RsvpPage() {
                   <div className="border border-olive/35 bg-olive/5 rounded-sm p-5 space-y-4">
                     <div>
                       <p className="font-sans text-xs tracking-[0.2em] text-olive uppercase mb-1">
-                        Payment Details ({capGele === "GELE" ? "Gele — ₦10,000" : "Cap — ₦7,000"})
+                        Payment Details ({capGele === "GELE" ? "Gele — ₦15,000" : "Cap — ₦10,000"})
                       </p>
                       <p className="font-sans text-xs text-deep-plum/70">
                         Kindly make payment into the account below and upload your payment receipt.
@@ -334,7 +334,7 @@ export default function RsvpPage() {
                       <div className="flex items-center justify-between gap-2">
                         <span className="text-deep-plum/60 text-xs">Amount</span>
                         <span className="font-semibold text-deep-plum">
-                          {capGele === "GELE" ? "₦10,000 (Gele)" : "₦7,000 (Cap)"}
+                          {capGele === "GELE" ? "₦15,000 (Gele)" : "₦10,000 (Cap)"}
                         </span>
                       </div>
                       <div className="flex items-center justify-between gap-2">

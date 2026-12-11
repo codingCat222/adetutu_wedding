@@ -123,7 +123,7 @@ export default function GuestsPage() {
                   <td className="p-3"><StatusBadge value={g.attendanceStatus} /></td>
                   <td className="p-3 text-deep-plum/70">
                     <div>
-                      <span>{{ GELE: "Gele (₦10k)", CAP: "Cap (₦7k)", NONE: "—" }[g.capGeleInterest] ?? "—"}</span>
+                      <span>{{ GELE: "Gele (₦15k)", CAP: "Cap (₦10k)", NONE: "—" }[g.capGeleInterest] ?? "—"}</span>
                       {g.paymentProofName && (
                         <Link
                           to={`/admin/guests/${g.id}`}

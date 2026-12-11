@@ -1,0 +1,21 @@
+BEGIN TRY
+
+BEGIN TRAN;
+
+IF COL_LENGTH('[dbo].[Guest]', 'paymentSenderName') IS NULL
+BEGIN
+    ALTER TABLE [dbo].[Guest] ADD [paymentSenderName] NVARCHAR(120);
+END;
+
+COMMIT TRAN;
+
+END TRY
+BEGIN CATCH
+
+IF @@TRANCOUNT > 0
+BEGIN
+    ROLLBACK TRAN;
+END;
+THROW
+
+END CATCH
