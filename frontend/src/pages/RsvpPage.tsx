@@ -168,7 +168,7 @@ export default function RsvpPage() {
 
   async function copyAccountNumber() {
     try {
-      await navigator.clipboard.writeText("7032026987");
+      await navigator.clipboard.writeText("0684963986");
       setCopiedAccount(true);
       setTimeout(() => setCopiedAccount(false), 2000);
     } catch {
@@ -339,12 +339,12 @@ export default function RsvpPage() {
                       </div>
                       <div className="flex items-center justify-between gap-2">
                         <span className="text-deep-plum/60 text-xs">Bank</span>
-                        <span className="font-medium text-deep-plum">OPay</span>
+                        <span className="font-medium text-deep-plum">GTBank</span>
                       </div>
                       <div className="flex items-center justify-between gap-2">
                         <span className="text-deep-plum/60 text-xs">Account Number</span>
                         <div className="flex items-center gap-2">
-                          <span className="font-mono font-semibold text-deep-plum tracking-wider">7032026987</span>
+                          <span className="font-mono font-semibold text-deep-plum tracking-wider">0684963986</span>
                           <button
                             type="button"
                             onClick={copyAccountNumber}
