@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://adetutu-wedding-1.onrender.com/api/:path*"
+      "destination": "https://adetutu-wedding.onrender.com/api/:path*"
     },
     {
       "source": "/(.*)",
